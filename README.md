@@ -20,6 +20,14 @@ The project uses a Random Forest Regression model for prediction and Streamlit t
 - Displays the estimated delivery time along with order details.
 - Provides a simple interface for making predictions.
 
+## Application Screenshots
+
+### Home Page
+![Application Home Page](screenshots/home.png)
+
+### Prediction Result
+![Prediction Result](screenshots/prediction.png)
+
 ## Dataset
 
 The dataset used in this project contains information related to food delivery, including delivery distance, weather conditions, traffic level, time of day, vehicle type, food preparation time, and courier experience.
